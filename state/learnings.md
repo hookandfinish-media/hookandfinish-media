@@ -23,3 +23,4 @@
 - Does a CTA end card on story Reels reduce views?
 - Pinterest: do kit-linked pins outperform cheat-sheet-linked pins on clicks?
 - 2026-12-04: 30 days, 0 sales. Gumroad 47 views (≈13 from Morocco = owner). Traffic problem: Pinterest 6 visits, IG/TikTok 0. History story reels get views but no clicks. Shift to PRODUCT content (gift angle, Chubby animals) and Etsy links (marketplace search traffic).
+- 2026-12-04: Etsy now 12 listings (8 single Chubby patterns at $3.99 added). Watch Etsy Stats views/favorites per listing over 7 days.
