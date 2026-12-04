@@ -14,4 +14,4 @@ await sl(7000);
 const r=await fetch('https://raw.githubusercontent.com/hookandfinish-media/hookandfinish-media/'+BR+'/tmpdl/'+PDF);const pdf=new File([await r.blob()],PDF,{type:'application/pdf'});
 inp=document.querySelectorAll('input[type=file]')[1];dt=new DataTransfer();dt.items.add(pdf);inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));
 await sl(7000);document.getElementById('listing-tags-input').focus();
-[r.status,pdf.size,document.body.innerText.match(/Buyers can download[\s\S]{0,170}/)?.[0],[...document.querySelectorAll('img')].filter(i=>/listing image/i.test(i.alt)).length,document.getElementById('listing-price-input').value,document.querySelectorAll('button[aria-label^="Delete tag"]').length]
+return [r.status,pdf.size,document.body.innerText.match(/Buyers can download[\s\S]{0,170}/)?.[0],[...document.querySelectorAll('img')].filter(i=>/listing image/i.test(i.alt)).length,document.getElementById('listing-price-input').value,document.querySelectorAll('button[aria-label^="Delete tag"]').length]
