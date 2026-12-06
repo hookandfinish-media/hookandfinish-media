@@ -24,3 +24,4 @@
 - Pinterest: do kit-linked pins outperform cheat-sheet-linked pins on clicks?
 - 2026-12-04: 30 days, 0 sales. Gumroad 47 views (≈13 from Morocco = owner). Traffic problem: Pinterest 6 visits, IG/TikTok 0. History story reels get views but no clicks. Shift to PRODUCT content (gift angle, Chubby animals) and Etsy links (marketplace search traffic).
 - 2026-12-04: Etsy now 12 listings (8 single Chubby patterns at $3.99 added). Watch Etsy Stats views/favorites per listing over 7 days.
+- 2026-12-06: IG winners = story reels Ep4 maths (2.5k & 2.2k views, 15s watch), Ep1 silk (1.7k, 34s), Ep9 machines (1.5k), Ep8 coral (1.4k). Losers: Ep7 Queen Victoria (135/149), Ep5 Aran (203), ALL slideshows incl. product slideshow (31 views, 1.7s). Kill slideshows. Reposting winners works (Ep4 repost ≈ original). Test: product end card on winners.
